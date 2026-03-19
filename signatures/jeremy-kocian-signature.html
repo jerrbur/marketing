@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jeremy Kocian – Email Signature</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 40px 20px;
+      box-sizing: border-box;
+    }
+    .instructions {
+      background: #fff;
+      border: 2px solid #4CAF50;
+      border-radius: 8px;
+      padding: 20px 28px;
+      max-width: 680px;
+      width: 100%;
+      margin-bottom: 32px;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    .instructions h2 { margin: 0 0 12px; font-size: 16px; color: #2e7d32; }
+    .instructions ol { margin: 0; padding-left: 20px; }
+    .instructions li { margin-bottom: 6px; }
+    .instructions code { background: #eee; padding: 1px 5px; border-radius: 3px; font-size: 13px; }
+    .signature-wrapper {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 32px;
+      max-width: 680px;
+      width: 100%;
+    }
+    /* ── SIGNATURE STARTS HERE ── */
+    #signature { font-family: Arial, sans-serif; }
+  </style>
+</head>
+<body>
+
+<div class="instructions">
+  <h2>How to add this signature to Gmail</h2>
+  <ol>
+    <li>Click anywhere inside the white signature box below.</li>
+    <li>Select all: <code>Ctrl + A</code> (Windows) or <code>Cmd + A</code> (Mac).</li>
+    <li>Copy: <code>Ctrl + C</code> / <code>Cmd + C</code>.</li>
+    <li>In Gmail, go to <strong>Settings → See all settings → Signature → Create new</strong>.</li>
+    <li>Click inside the signature text area and paste: <code>Ctrl + V</code> / <code>Cmd + V</code>.</li>
+    <li>Click <strong>Save Changes</strong> at the bottom of the settings page.</li>
+  </ol>
+  <p style="margin:12px 0 0;color:#555;">
+    <strong>Note:</strong> Replace the placeholder photo URL with a direct link to Jeremy's headshot
+    (e.g., hosted on Google Drive, Dropbox, or your website). Gmail will display images
+    referenced by URL — do not paste a local file path.
+  </p>
+</div>
+
+<!-- ═══════════════════════════════════════════════════
+     SIGNATURE — select everything inside this wrapper
+     ═══════════════════════════════════════════════════ -->
+<div class="signature-wrapper" id="signature">
+
+  <table cellpadding="0" cellspacing="0" border="0"
+         style="font-family:Arial,sans-serif;font-size:14px;color:#333;">
+    <tr>
+      <td style="padding-bottom:16px;" colspan="2">
+        <span style="font-family:Arial,sans-serif;font-size:14px;color:#333;">Best regards,</span>
+      </td>
+    </tr>
+    <tr>
+      <!-- Left: headshot + social icons stacked -->
+      <td style="vertical-align:top;padding-right:24px;text-align:center;">
+        <!-- Photo: replace the src URL with a hosted image link -->
+        <img
+          src="REPLACE_WITH_PHOTO_URL"
+          alt="Jeremy Kocian"
+          width="130"
+          style="display:block;width:130px;height:auto;border-radius:4px;"
+        />
+        <!-- Social icons -->
+        <table cellpadding="0" cellspacing="0" border="0"
+               style="margin-top:12px;display:inline-table;">
+          <tr>
+            <td style="padding-right:8px;">
+              <a href="https://www.linkedin.com/in/REPLACE_LINKEDIN_HANDLE"
+                 target="_blank" style="text-decoration:none;">
+                <img
+                  src="https://cdn-icons-png.flaticon.com/32/174/174857.png"
+                  alt="LinkedIn" width="28" height="28"
+                  style="display:block;border-radius:50%;"
+                />
+              </a>
+            </td>
+            <td>
+              <a href="https://www.instagram.com/REPLACE_INSTAGRAM_HANDLE"
+                 target="_blank" style="text-decoration:none;">
+                <img
+                  src="https://cdn-icons-png.flaticon.com/32/2111/2111463.png"
+                  alt="Instagram" width="28" height="28"
+                  style="display:block;border-radius:50%;"
+                />
+              </a>
+            </td>
+          </tr>
+        </table>
+      </td>
+
+      <!-- Right: name, titles, divider, contact links -->
+      <td style="vertical-align:top;">
+        <!-- Name -->
+        <div style="font-size:16px;font-weight:bold;color:#111;margin-bottom:4px;">
+          Jeremy Kocian
+        </div>
+
+        <!-- Titles -->
+        <div style="font-size:13px;color:#444;line-height:1.5;margin-bottom:2px;">
+          Co-Founder | Chief Marketing Officer
+        </div>
+        <div style="font-size:13px;color:#444;line-height:1.5;margin-bottom:2px;">
+          Vegan Creator Con | Vegan Street Fair
+        </div>
+        <div style="font-size:13px;color:#444;line-height:1.5;margin-bottom:14px;">
+          VSF Connects Incorporated
+        </div>
+
+        <!-- Divider -->
+        <div style="border-top:1px solid #ccc;margin-bottom:14px;width:340px;max-width:100%;"></div>
+
+        <!-- Schedule a chat -->
+        <table cellpadding="0" cellspacing="0" border="0" style="margin-bottom:8px;">
+          <tr>
+            <td style="padding-right:8px;vertical-align:middle;">
+              <span style="font-size:15px;">📞</span>
+            </td>
+            <td style="vertical-align:middle;">
+              <a href="REPLACE_WITH_SCHEDULING_LINK"
+                 target="_blank"
+                 style="color:#1155cc;text-decoration:underline;font-size:13px;font-weight:bold;letter-spacing:0.3px;">
+                SCHEDULE A CHAT
+              </a>
+            </td>
+          </tr>
+        </table>
+
+        <!-- Email -->
+        <table cellpadding="0" cellspacing="0" border="0" style="margin-bottom:8px;">
+          <tr>
+            <td style="padding-right:8px;vertical-align:middle;">
+              <span style="font-size:15px;">✉️</span>
+            </td>
+            <td style="vertical-align:middle;">
+              <a href="mailto:jeremy@vegancreatorcon.com"
+                 style="color:#333;text-decoration:none;font-size:13px;">
+                jeremy@vegancreatorcon.com
+              </a>
+            </td>
+          </tr>
+        </table>
+
+        <!-- Websites -->
+        <table cellpadding="0" cellspacing="0" border="0">
+          <tr>
+            <td style="padding-right:8px;vertical-align:middle;">
+              <span style="font-size:15px;">🌐</span>
+            </td>
+            <td style="vertical-align:middle;">
+              <a href="https://vegancreatorcon.com"
+                 target="_blank"
+                 style="color:#333;text-decoration:none;font-size:13px;">
+                vegancreatorcon.com
+              </a>
+              &nbsp;&nbsp;
+              <a href="https://veganstreetfair.com"
+                 target="_blank"
+                 style="color:#333;text-decoration:none;font-size:13px;">
+                veganstreetfair.com
+              </a>
+            </td>
+          </tr>
+        </table>
+
+      </td>
+    </tr>
+  </table>
+
+</div>
+<!-- ═══════════════════════════════════════════════════ -->
+
+</body>
+</html>
